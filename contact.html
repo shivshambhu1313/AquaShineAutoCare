@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — AquaShine AutoCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-theme="light">
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand"><div class="logo">AS</div><div><h1 class="brand-name">AquaShine AutoCare</h1></div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cartCountContact">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section contact-page">
+  <h1>Contact & Inquiries</h1>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>About AquaShine</h3>
+      <p>AquaShine AutoCare is your neighborhood professional car wash and premium car care store. We combine mobile and in-shop services to give cars long-lasting protection and shine.</p>
+      <ul>
+        <li>Address: 123 Auto Lane, Motor City</li>
+        <li>Email: support@aquashine.example</li>
+        <li>Phone: +1 (555) 123-4567</li>
+      </ul>
+    </div>
+
+    <div class="contact-card">
+      <h3>Send us a message or book a service</h3>
+      <form id="contactForm">
+        <input type="text" id="contactName" placeholder="Your name" required>
+        <input type="email" id="contactEmail" placeholder="Your email" required>
+        <input type="text" id="contactService" placeholder="Service (optional)" value="" >
+        <textarea id="contactMsg" placeholder="Your message" rows="6" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid"><div><h4>AquaShine</h4></div><div><h5>Links</h5><a href="index.html">Home</a></div></div>
+  <div class="footer-bottom">&copy; <span id="year5"></span> AquaShine AutoCare</div>
+</footer>
+
+<script src="assets/scripts.js"></script>
+<script>initContact();</script>
+</body>
+</html>

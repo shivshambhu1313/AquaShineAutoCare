@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cart — AquaShine AutoCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-theme="light">
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand"><div class="logo">AS</div><div><h1 class="brand-name">AquaShine AutoCare</h1></div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cartCountCart">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Your Cart</h1>
+  <div id="cartArea"></div>
+  <div class="cart-actions">
+    <button id="checkoutBtn" class="btn primary">Proceed to Checkout</button>
+    <button id="clearCartBtn" class="btn outline">Clear Cart</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid"><div><h4>AquaShine</h4></div><div><h5>Contact</h5><p>support@aquashine.example</p></div></div>
+  <div class="footer-bottom">&copy; <span id="year4"></span> AquaShine AutoCare</div>
+</footer>
+
+<script src="assets/scripts.js"></script>
+<script>initCart();</script>
+</body>
+</html>

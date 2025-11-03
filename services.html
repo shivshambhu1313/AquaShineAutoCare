@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services — AquaShine AutoCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-theme="light">
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand"><div class="logo">AS</div><div><h1 class="brand-name">AquaShine AutoCare</h1></div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cartCountServices">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Our Services & Pricing</h1>
+  <p class="muted">Choose a service below and click <em>Book</em> to create a service inquiry. Appointments are confirmed via email.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=900&q=80" alt="Exterior wash">
+      <h3>Exterior Wash</h3>
+      <p>Hand wash, wheel cleaning, tire dressing and quick wax. Great for weekly upkeep.</p>
+      <div class="price">$15</div>
+      <a class="btn small" href="contact.html?service=Exterior%20Wash">Book</a>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=900&q=80" alt="Interior detailing">
+      <h3>Interior Detailing</h3>
+      <p>Deep vacuuming, shampooing carpets, steam-clean seats, odor removal, and trim conditioning.</p>
+      <div class="price">$65</div>
+      <a class="btn small" href="contact.html?service=Interior%20Detailing">Book</a>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Paint correction">
+      <h3>Paint Correction & Polishing</h3>
+      <p>Machine compounding & multi-stage polishing to remove swirls and mild scratches.</p>
+      <div class="price">From $120</div>
+      <a class="btn small" href="contact.html?service=Paint%20Correction">Book</a>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1549921296-3a85a7c72f8f?auto=format&fit=crop&w=900&q=80" alt="Ceramic coating">
+      <h3>Ceramic Coating</h3>
+      <p>Long-term protection and gloss. Includes prep, decontamination and professional application.</p>
+      <div class="price">From $350</div>
+      <a class="btn small" href="contact.html?service=Ceramic%20Coating">Book</a>
+    </div>
+  </div>
+
+  <section class="faq">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item"><strong>How long does a full detail take?</strong><p>Typically 3–6 hours depending on the vehicle size and condition.</p></div>
+    <div class="faq-item"><strong>Do you offer mobile detailing?</strong><p>Yes — contact us with your address and we’ll check availability.</p></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid"><div><h4>AquaShine</h4></div><div><h5>Contact</h5><p>support@aquashine.example</p></div></div>
+  <div class="footer-bottom">&copy; <span id="yearServices"></span> AquaShine AutoCare</div>
+</footer>
+
+<script src="assets/scripts.js"></script>
+<script>initServices();</script>
+</body>
+</html>

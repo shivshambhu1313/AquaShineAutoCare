@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AquaShine AutoCare — Premium car wash services and car care products. Professional detailing, premium shampoos, waxes, and accessories.">
+<title>AquaShine AutoCare — Premium Car Wash & Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-theme="light">
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">AS</div>
+      <div>
+        <h1 class="brand-name">AquaShine AutoCare</h1>
+        <div class="tag">Professional Detailing • Premium Products</div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cartCount">0</span></a>
+    </nav>
+
+    <button id="themeToggle" class="icon-btn">Dark</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero container">
+    <div class="hero-left">
+      <span class="badge">Trusted • Local • Fast</span>
+      <h2>Bring the Showroom Shine Back to Your Car</h2>
+      <p class="lead">AquaShine AutoCare offers professional car wash services and a curated store of premium car care products — from foaming shampoos to advanced ceramic waxes.</p>
+      <div class="cta-row">
+        <a href="services.html" class="btn primary">Book a Service</a>
+        <a href="shop.html" class="btn outline">Shop Products</a>
+      </div>
+
+      <ul class="hero-features">
+        <li><strong>Same-day appointments</strong> for detailing</li>
+        <li><strong>Free local delivery</strong> on orders $50+</li>
+        <li><strong>Secure payments</strong> & 30-day returns</li>
+      </ul>
+    </div>
+
+    <div class="hero-right">
+      <img src="https://washnwhips.com/cdn/shop/articles/The_Significance_of_Professional_Car_Detailing-_More_Than_Just_a_Clean_Car.jpg?v=1720719551?auto=format&fit=crop&w=1200&q=80" alt="Car being washed at professional detailer">
+    </div>
+  </section>
+
+  <!-- Services teaser -->
+  <section class="container section services-teaser">
+    <h2>Our Services</h2>
+    <p class="muted">From a quick exterior wash to full interior detailing — we treat each car like our own.</p>
+    <div class="grid-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Exterior wash">
+        <h3>Exterior Wash</h3>
+        <p>Complete exterior wash, wheel cleaning, and quick wax. Perfect for routine maintenance.</p>
+        <div class="price">$15</div>
+        <a class="btn small" href="services.html?book=Exterior+Wash">Book</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80" alt="Interior detailing">
+        <h3>Interior Detailing</h3>
+        <p>Vacuuming, steam-clean seats & carpets, dashboard and panel treatment, stain removal.</p>
+        <div class="price">$65</div>
+        <a class="btn small" href="services.html?book=Interior+Detailing">Book</a>
+      </div>
+
+      <div class="card">
+        <img src="https://carrera.pk/cdn/shop/articles/Reasons_Why_Car_Paint_Protection_is_Important.webp?v=1706187238?auto=format&fit=crop&w=800&q=80" alt="Ceramic coating">
+        <h3>Paint Protection & Polishing</h3>
+        <p>Compounding, polishing and ceramic coating to protect your paint and boost gloss.</p>
+        <div class="price">From $150</div>
+        <a class="btn small" href="services.html?book=Paint+Protection">Book</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="container section">
+    <h2>Featured Products</h2>
+    <div class="grid grid-4" id="featuredGrid"></div>
+  </section>
+
+  <!-- Why choose us -->
+  <section class="container section about-lite">
+    <h2>Why AquaShine?</h2>
+    <div class="two-col">
+      <div>
+        <p><strong>Expert technicians:</strong> Our detailers use industry-standard techniques to safely clean and protect your car.</p>
+        <p><strong>Curated products:</strong> We sell only tried-and-tested car care products — no low-quality fillers.</p>
+      </div>
+      <div>
+        <p><strong>Transparent pricing:</strong> All services and product prices are listed clearly — no hidden fees.</p>
+        <p><strong>Satisfaction guarantee:</strong> If you are not satisfied within 30 days, contact us for support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="container section newsletter">
+    <div class="newsletter-card">
+      <h3>Subscribe & Save</h3>
+      <p>Join our newsletter and get 10% off your first order, plus pro tips for car care.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" required placeholder="Your email address">
+        <button class="btn primary" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>AquaShine AutoCare</h4>
+      <p>Premium car wash services & products. Contact: support@aquashine.example | +1 (555) 123-4567</p>
+    </div>
+    <div>
+      <h5>Quick Links</h5>
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h5>Follow</h5>
+      <a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; <span id="year"></span> AquaShine AutoCare • All rights reserved</div>
+</footer>
+
+<button id="scrollTop" class="scroll-top">↑</button>
+
+<script src="assets/scripts.js"></script>
+<script>initHome();</script>
+</body>
+</html>

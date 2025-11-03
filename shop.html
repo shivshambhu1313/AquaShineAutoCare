@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — AquaShine AutoCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-theme="light">
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand"><div class="logo">AS</div><div><h1 class="brand-name">AquaShine AutoCare</h1></div></div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cartCountShop">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Shop Car Care Products</h1>
+  <div class="shop-layout">
+    <aside class="filters">
+      <h4>Filters</h4>
+      <label>Category</label>
+      <select id="filterCategory">
+        <option value="all">All</option>
+        <option value="shampoo">Shampoo</option>
+        <option value="wax">Wax</option>
+        <option value="accessory">Accessory</option>
+        <option value="detailer">Detailer</option>
+      </select>
+
+      <label>Max price: $<span id="priceVal">200</span></label>
+      <input type="range" id="filterPrice" min="5" max="200" value="200">
+
+      <label>Rating</label>
+      <select id="filterRating">
+        <option value="0">Any</option>
+        <option value="4">4 & up</option>
+        <option value="3">3 & up</option>
+      </select>
+
+      <h4>Sort</h4>
+      <select id="sortSelect">
+        <option value="default">Featured</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="rating-desc">Top Rated</option>
+      </select>
+    </aside>
+
+    <section class="products">
+      <div class="toolbar">
+        <div id="resultsCount">0 products</div>
+        <div class="view-toggle"></div>
+      </div>
+
+      <div id="productsGrid" class="grid grid-4"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h4>AquaShine</h4><p>Premium car cleaning products.</p></div>
+    <div><h5>Links</h5><a href="index.html">Home</a><a href="shop.html">Shop</a></div>
+    <div><h5>Contact</h5><p>support@aquashine.example</p></div>
+  </div>
+  <div class="footer-bottom">&copy; <span id="year2"></span> AquaShine AutoCare</div>
+</footer>
+
+<script src="assets/scripts.js"></script>
+<script>initShop();</script>
+</body>
+</html>
